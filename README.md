@@ -6,7 +6,7 @@
 - **資料在自己手上**：每位老師各自部署，資料存在自己的 Cloudflare 帳號
 - **免安裝 App**：家長用手機瀏覽器開啟，可「加入主畫面」當成 App 使用
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/YOUR_GITHUB_ACCOUNT/homeroom)
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/changjustin75-collab/homeroom)
 
 ---
 
