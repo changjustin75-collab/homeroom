@@ -147,3 +147,4 @@ npm run deploy                    # 會先自動套用資料表變更
 修改 `src/db/schema.ts` → `npm run db:generate` → commit `migrations/`。部署時（`predeploy`）會自動套用。
 
 **請保持向下相容**（只新增欄位或資料表，不刪除、不改名），因為其他老師會在不同時間更新。
+作者：張世杰(changjustin75@gmail.com)
